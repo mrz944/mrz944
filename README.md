@@ -81,52 +81,6 @@ I build LLM integrations, automation and web apps. After hours I recompile 90s r
 
 </details>
 
-<details>
-<summary><b>Forks</b> (15, other people's work I use or learn from)</summary>
-<br>
-
-**Voice and AI tools**
-
-| Fork | What it is | Original |
-| --- | --- | --- |
-| **[VoiceInk](https://github.com/mrz944/VoiceInk)** | Voice-to-text for macOS | [Beingpax/VoiceInk](https://github.com/Beingpax/VoiceInk) |
-| **[hyprvoice](https://github.com/mrz944/hyprvoice)** | Voice typing for Wayland and Hyprland | [LeonardoTrapani/hyprvoice](https://github.com/LeonardoTrapani/hyprvoice) |
-| **[hermes-antigravity-auth](https://github.com/mrz944/hermes-antigravity-auth)** | Google Antigravity OAuth plugin for Hermes Agent | [Reedtrullz/hermes-antigravity-auth](https://github.com/Reedtrullz/hermes-antigravity-auth) |
-
-**Machine learning and self-driving**
-
-| Fork | What it is | Original |
-| --- | --- | --- |
-| **[self-driving-car](https://github.com/mrz944/self-driving-car)** | Udacity Self-Driving Car Nanodegree projects | [ndrplz/self-driving-car](https://github.com/ndrplz/self-driving-car) |
-| **[VPilot](https://github.com/mrz944/VPilot)** | Tools for talking to DeepGTAV | [aitorzip/VPilot](https://github.com/aitorzip/VPilot) |
-| **[Kaggle-Invasive-Species-Monitoring-Competition](https://github.com/mrz944/Kaggle-Invasive-Species-Monitoring-Competition)** | The 1st place solution, by its author | [jamesrequa/Kaggle-Invasive-Species-Monitoring-Competition](https://github.com/jamesrequa/Kaggle-Invasive-Species-Monitoring-Competition) |
-
-**Games and graphics**
-
-| Fork | What it is | Original |
-| --- | --- | --- |
-| **[LegacyGwent](https://github.com/mrz944/LegacyGwent)** | Recreation of the Gwent beta | [shinoi2/Cynthia.Card](https://github.com/shinoi2/Cynthia.Card) |
-| **[gwent-data-release](https://github.com/mrz944/gwent-data-release)** | Gwent card data as JSON | [GwentCommunityDevelopers/gwent-data-release](https://github.com/GwentCommunityDevelopers/gwent-data-release) |
-| **[PySpace](https://github.com/mrz944/PySpace)** | GLSL fractal ray marcher | [HackerPoet/PySpace](https://github.com/HackerPoet/PySpace) |
-
-**Web3**
-
-| Fork | What it is | Original |
-| --- | --- | --- |
-| **[solana-intro-frontend](https://github.com/mrz944/solana-intro-frontend)** | Solana Core course | [buildspace/solana-intro-frontend](https://github.com/buildspace/solana-intro-frontend) |
-| **[solana-ping-frontend](https://github.com/mrz944/solana-ping-frontend)** | Solana Core course | [buildspace/solana-ping-frontend](https://github.com/buildspace/solana-ping-frontend) |
-| **[nft-drop-starter-project](https://github.com/mrz944/nft-drop-starter-project)** | NFT drop starter | [buildspace/nft-drop-starter-project](https://github.com/buildspace/nft-drop-starter-project) |
-
-**Learning and web**
-
-| Fork | What it is | Original |
-| --- | --- | --- |
-| **[python-training](https://github.com/mrz944/python-training)** | Python for analysts and traders | [jpmorganchase/python-training](https://github.com/jpmorganchase/python-training) |
-| **[workshops](https://github.com/mrz944/workshops)** | Ruby on Rails workshops | [netguru-training/workshops](https://github.com/netguru-training/workshops) |
-| **[solr-faceted-search-react](https://github.com/mrz944/solr-faceted-search-react)** | Faceted search components for React | [HuygensING/solr-faceted-search-react](https://github.com/HuygensING/solr-faceted-search-react) |
-
-</details>
-
 ---
 
 <p align="center"><a href="https://zadka.co/">zadka.co</a> · <a href="mailto:marcin@zadka.co">marcin@zadka.co</a></p>
