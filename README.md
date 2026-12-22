@@ -4,22 +4,25 @@ I build LLM integrations, automation and web apps. After hours I recompile 90s r
 
 ## Play one now
 
-<a href="https://nfs3.xyz"><img src="assets/nfs3.webp" alt="Need for Speed III: Hot Pursuit in the browser" width="100%"></a>
-
-**[Need for Speed III: Hot Pursuit](https://github.com/mrz944/nfs3-web)** <a href="https://github.com/mrz944/nfs3-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs3-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a><br>
-The original 1998 game, recompiled from x86 to WebAssembly. Up to 8 players per room, lap records with replays. **[Play at nfs3.xyz](https://nfs3.xyz)**
-
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://nfs4.xyz"><img src="assets/nfs4.webp" alt="Need for Speed: High Stakes in the browser" width="100%"></a>
-<br><b><a href="https://github.com/mrz944/nfs4-web">Need for Speed: High Stakes</a></b> <a href="https://github.com/mrz944/nfs4-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs4-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a>
-<br>The 1999 sequel with online racing, in early beta. Bring your own game files. <b><a href="https://nfs4.xyz">Play at nfs4.xyz</a></b>
+<td width="33%" valign="top">
+<a href="https://nfs3.xyz"><img src="assets/nfs3.webp" alt="Need for Speed III: Hot Pursuit in the browser" width="100%"></a>
+<br><b><a href="https://github.com/mrz944/nfs3-web">NFS III: Hot Pursuit</a></b> <a href="https://github.com/mrz944/nfs3-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs3-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a>
+<br>The 1998 original, recompiled to WebAssembly. Up to 8 players per room.
+<br><b><a href="https://nfs3.xyz">Play at nfs3.xyz</a></b>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+<a href="https://nfs4.xyz"><img src="assets/nfs4.webp" alt="Need for Speed: High Stakes in the browser" width="100%"></a>
+<br><b><a href="https://github.com/mrz944/nfs4-web">NFS: High Stakes</a></b> <a href="https://github.com/mrz944/nfs4-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs4-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a>
+<br>The 1999 sequel with online racing, in early beta. Bring your own game files.
+<br><b><a href="https://nfs4.xyz">Play at nfs4.xyz</a></b>
+</td>
+<td width="33%" valign="top">
 <a href="https://nfs2se.xyz"><img src="assets/nfs2se.webp" alt="Need for Speed II: Special Edition in the browser" width="100%"></a>
-<br><b><a href="https://github.com/mrz944/nfs2se-web">Need for Speed II: Special Edition</a></b> <a href="https://github.com/mrz944/nfs2se-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs2se-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a>
-<br>The 3dfx version from 1997, with Glide 2 redrawn in WebGL 2. <b><a href="https://nfs2se.xyz">Play at nfs2se.xyz</a></b>
+<br><b><a href="https://github.com/mrz944/nfs2se-web">NFS II: Special Edition</a></b> <a href="https://github.com/mrz944/nfs2se-web/stargazers"><img src="https://img.shields.io/github/stars/mrz944/nfs2se-web?style=flat-square&label=%E2%98%85&labelColor=0a1230&color=ffc83d" alt="GitHub stars"></a>
+<br>The 3dfx version from 1997, with Glide 2 redrawn in WebGL 2.
+<br><b><a href="https://nfs2se.xyz">Play at nfs2se.xyz</a></b>
 </td>
 </tr>
 </table>
